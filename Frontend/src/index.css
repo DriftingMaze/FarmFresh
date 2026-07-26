@@ -1,0 +1,26 @@
+body {
+  background-color: #f8f9fa;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.page-title {
+  margin-bottom: 20px;
+  color: #2d6a4f;
+}
+
+.green-btn {
+  background-color: #2d6a4f;
+  border-color: #2d6a4f;
+  color: white;
+}
+
+.green-btn:hover {
+  background-color: #1b4332;
+  border-color: #1b4332;
+  color: white;
+}
